@@ -1,0 +1,75 @@
+{
+  "mode": "full",
+  "complete": true,
+  "error": null,
+  "finished_at": "2026-11-27T07:47:00+00:00",
+  "categories": {
+    "bread": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_bread",
+      "listed": 87,
+      "selected": 70
+    },
+    "cake": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_cake",
+      "listed": 105,
+      "selected": 70
+    },
+    "cookies": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_cookies",
+      "listed": 91,
+      "selected": 70
+    },
+    "curry": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_curry",
+      "listed": 64,
+      "selected": 64
+    },
+    "fried rice": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_fried_rice",
+      "listed": 20,
+      "selected": 20
+    },
+    "pasta": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_pasta",
+      "listed": 15,
+      "selected": 15
+    },
+    "pizza": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_pizza",
+      "listed": 23,
+      "selected": 23
+    },
+    "salad": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_salad",
+      "listed": 89,
+      "selected": 70
+    },
+    "soup": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_soup",
+      "listed": 193,
+      "selected": 70
+    },
+    "casserole": {
+      "url": "https://en.wikibooks.org/wiki/Category:Recipes_for_casserole",
+      "listed": 57,
+      "selected": 57
+    }
+  },
+  "attempted": 523,
+  "accepted": 514,
+  "status_counts": {
+    "ok": 514,
+    "insufficient_ingredients": 8,
+    "missing_ingredients_heading": 1
+  },
+  "line_exclusions": {
+    "optional": 148,
+    "alternative_or_ambiguous": 356,
+    "unparsed_line": 504,
+    "optional_section": 75
+  },
+  "distinct_ingredients": 1289,
+  "requests": 416,
+  "cache_hits": 119,
+  "recipes_sha256": "cd3564464a8e118fe2a5b7f448dc46c01d06d8bbe71cdc675986bcf790b159da"
+}
